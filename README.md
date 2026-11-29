@@ -2,7 +2,7 @@
 
 Built for the WeMakeDevs x Flagsmith **Toggle Wars** hackathon, **Track 1 (Test Something Real)**.
 
-- **Live app:** https://flagsmith-drab.vercel.app/ or https://flagsmith-drab.vercel.app/?simulate=1
+- **Live app:** https://flagsmith-drab.vercel.app/ and https://flagsmith-drab.vercel.app/?simulate=1
 
 
 > **Note:** ResumeRadar is a test page, not a real resume analyser. The "Analyze my resume" button sends a conversion event to Flagsmith, and that click is what the experiment measures. Most of the traffic in the experiment (500 visitors) is **simulated**; the rest comes from a few real visits to the live site.
